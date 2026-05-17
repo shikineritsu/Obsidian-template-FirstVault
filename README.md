@@ -7,7 +7,7 @@
 ├── 01_Projects  
 │ ├── Research  
 │ └── Development 
-├── 02_Daily   
+├── 02_Journal 
 ├── 03_Notes  
 ├── 04_Inbox  
 └── 99_Archive  
@@ -17,8 +17,9 @@
 # 00_TODO
 ## General
 定まった期限がないもの。
-これとカレンダーでタスク管理
+これとカレンダーでタスク管理、Journalで記録
 ```
+これとカレンダーでタスク管理、Journalで記録
 # Must(最優先)
 - [ ] 
 # Next(次点)
@@ -86,17 +87,26 @@ project-name/
 作業ログ
 ## Archive
 アーカイブ
-# 02_Daily
+# 02_Journal
+## Daily
 1日1ページ。作業ログと気付き・所感
 ```
-例
-(2026-05-15)(ファイル名)
-## Log  (やったことのログ)
-- MCP調査  
-- Claude Code検証  
-## Thoughts  (今日の気付き、所感)
-- memory layer重要  
-- tool routing難しい  
+# {{date:YYYY-MM-DD ddd}}
+
+## Log
+
+## Thoughts
+
+## Next day TODO
+```
+## Weekly
+```
+# Week {{date:gggg-[W]ww}}
+## Log
+
+## Thoughts
+
+## Next week TODO
 ```
 # 03_Inbox
 雑なメモなど。その他枠。

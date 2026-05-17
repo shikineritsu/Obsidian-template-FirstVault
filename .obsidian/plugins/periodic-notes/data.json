@@ -3,20 +3,22 @@
   "hasMigratedDailyNoteSettings": false,
   "hasMigratedWeeklyNoteSettings": false,
   "daily": {
-    "format": "",
-    "template": "",
-    "folder": "",
+    "format": "YYYY-MM-DD.md",
+    "template": "02_Journal/Templates/Daily.md",
+    "folder": "02_Journal/Daily",
     "enabled": true
   },
   "weekly": {
-    "format": "",
-    "template": "",
-    "folder": ""
+    "format": "gggg-[W]ww",
+    "template": "02_Journal/Templates/Weekly.md",
+    "folder": "02_Journal/Weekly",
+    "enabled": true
   },
   "monthly": {
     "format": "",
     "template": "",
-    "folder": ""
+    "folder": "Journal/Monthly",
+    "enabled": false
   },
   "quarterly": {
     "format": "",
