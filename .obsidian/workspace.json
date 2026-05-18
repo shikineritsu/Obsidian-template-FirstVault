@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_TODO/General.md",
+                "file": "README.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "General"
+              "title": "README"
             }
           }
         ]
@@ -197,8 +197,10 @@
   },
   "active": "e7a7b303c61786dc",
   "lastOpenFiles": [
-    "04_Notes/Ideas.md",
+    "01_Projects/Research/project-name 1/README.md",
+    "01_Projects/Development/project-name/README.md",
     "00_TODO/General.md",
+    "04_Notes/Ideas.md",
     "README.md",
     "02_Journal/Weekly/2026-W21.md",
     "02_Journal/Daily/2026-05-18.01.md",
@@ -223,7 +225,6 @@
     "01_Projects/Research/project-name 1/LOG/hoge.md",
     "01_Projects/Research/project-name 1/TODO.md",
     "01_Projects/Research/project-name 1/References.md",
-    "01_Projects/Research/project-name 1/README.md",
     "01_Projects/Research/project-name 1/Notes",
     "01_Projects/Research/project-name 1/LOG",
     "01_Projects/Research/project-name 1/Archive",
@@ -232,7 +233,6 @@
     "01_Projects/Development/project-name/LOG.md",
     "01_Projects/Development/project-name/Archive/hoge.md",
     "01_Projects/Research/project-name 1/Notes/hoge.md",
-    "01_Projects/Research/project-name 1/Archive/hoge.md",
     "無題のファイル.canvas",
     "無題のファイル 2.canvas",
     "無題のファイル 1.canvas"
