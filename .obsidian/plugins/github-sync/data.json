@@ -1,0 +1,9 @@
+{
+  "remoteURL": "git@github.com:shikineritsu/MyVault.git",
+  "gitLocation": "",
+  "syncinterval": 0,
+  "isSyncOnLoad": false,
+  "checkStatusOnLoad": true,
+  "noticeLevel": "ALL",
+  "showSyncSuccessNotice": true
+}
