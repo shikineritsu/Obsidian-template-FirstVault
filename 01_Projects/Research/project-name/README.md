@@ -1,4 +1,4 @@
-# ae-integrated-training
+# project-template
 # Goal
 
 # Points
